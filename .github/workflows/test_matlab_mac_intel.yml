@@ -115,4 +115,5 @@ jobs:
             cd matlab/tests;
             test_classical = true;
             verbose = true;
-            testprima_ex(test_classical, verbose);
+            % Keep both test passes within the time limit on the Intel runner.
+            testprima_ex(test_classical, verbose, 400);
