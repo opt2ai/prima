@@ -115,4 +115,4 @@ jobs:
             cd matlab/tests;
             test_classical = true;
             verbose = true;
-            testprima_ex(test_classical, verbose);
+            testprima_ex(test_classical, verbose, 150);
